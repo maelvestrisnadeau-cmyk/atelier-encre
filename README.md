@@ -21,4 +21,6 @@ Avec GitHub Pages activé sur la branche principale, le jeu est jouable en ligne
 - **Enchantements** : un sceau tracé autour de la bougie ou du pot enchante l'objet.
 - **Lieu** : atelier (air calme) ou jardin (brise, flaques qui sèchent vite).
 
-Le grimoire, les défis et les énigmes se remplissent au fil des découvertes (sauvegardés dans le navigateur).
+- **Sons** : crépitement du feu, pluie, vent, tonnerre, pierres qui tombent, carillons… tous générés dans le navigateur (aucun fichier audio). Bouton « Son » pour les couper.
+
+Le grimoire est un petit livre illustré, rangé en chapitres (Éléments, Duos, Secrets, Enchantements). Il se remplit au fil des découvertes, comme les défis et les énigmes (tout est sauvegardé dans le navigateur).
